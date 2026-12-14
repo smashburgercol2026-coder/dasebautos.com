@@ -6,5 +6,6 @@
   "scripts": {
     "start": "node app-server.cjs",
     "test:smoke": "node scripts/smoke.js"
-  }
+  },
+  "main": "index.js"
 }
