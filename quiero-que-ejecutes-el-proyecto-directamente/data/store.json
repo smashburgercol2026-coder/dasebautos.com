@@ -1,0 +1,100 @@
+{
+  "vehicles": [
+    {
+      "brand": "Renault ",
+      "model": " Stepway ",
+      "version": "Expression",
+      "year": 2017,
+      "price": 35900000,
+      "mileage": 135000,
+      "city": "Bogotá",
+      "transmission": "Manual",
+      "fuel": "Gasolina",
+      "color": "gris",
+      "status": "published",
+      "description": "¡Espectacular Renault Stepway Expression modelo 2017!\n\nMotor 1.6L 16V de 105 HP, caja mecánica de 5 cambios, muy económico, repuestos baratos en todo Colombia. 135.000 kilómetros.\n\nPrecio de oportunidad por fuera de estándar.\nDetalles de pintura y latonería , por lo cual está fuera de estándar, pero no tiene reclamación ante aseguradora, no tiene reporte en Fasecolda por mayor cuantía. Ya está totalmente arreglado, alineado, sin fallas, sin testigos. Funcionalmente perfecto.\n\nPapeles al día:\nSOAT hasta: 14 de Diciembre de 2026\nTecnomecánica hasta: 31 de Marzo de 2026\nTraspaso inmediato.",
+      "images": [
+        "/uploads/ff2ed7b4-afd3-46a6-8d4e-4c9bdb53ce68.jpg",
+        "/uploads/98959bdf-5f33-4881-a719-c8ba9a597aec.jpg",
+        "/uploads/83ad8fdd-49f8-431a-8583-d98e74752521.jpg",
+        "/uploads/d121a48a-f55b-4806-9c2a-2d5bd7e7a3c4.jpg",
+        "/uploads/bd5c7668-5794-4b7c-b643-ee0447fd01a9.jpg",
+        "/uploads/7e6891cc-fe23-4e48-9f1f-052020ea3559.jpg",
+        "/uploads/1d4723dd-2be9-4a5b-8185-fd81037db6a3.jpg",
+        "/uploads/d5a724e8-a592-48b6-b306-ab274cca8b52.jpg",
+        "/uploads/bfde12be-ba71-4c79-a50d-02067bc5ae03.jpg",
+        "/uploads/f1492b4c-30e3-4291-ba83-b08f5745f698.jpg",
+        "/uploads/5416222d-822c-48ba-9223-1188024bc039.jpg",
+        "/uploads/31f74e8b-284e-4763-9e49-0fde77de318a.jpg",
+        "/uploads/dd8142ea-8e9a-4a3a-9197-069ab238a4d2.jpg",
+        "/uploads/77f3225c-d254-489a-87be-bc1b9bf73abe.jpg",
+        "/uploads/442c2e70-3f4b-4020-a412-7b857da0adb1.jpg"
+      ],
+      "image": "/uploads/ff2ed7b4-afd3-46a6-8d4e-4c9bdb53ce68.jpg",
+      "id": "6c4a8d35-b42a-474e-b3de-59d89573ecfb",
+      "slug": "renault-stepway-2017-892d9",
+      "createdAt": "2026-12-14T16:02:34.091Z",
+      "updatedAt": "2026-12-14T16:02:37.475Z"
+    }
+  ],
+  "customers": [],
+  "leads": [
+    {
+      "id": "d4dfe0ee-85cd-41ba-81d4-781889b3d1e3",
+      "name": "Cliente temporal",
+      "phone": "3000000000",
+      "status": "nuevo",
+      "createdAt": "2026-12-14T16:20:53.087Z"
+    },
+    {
+      "id": "9ccfdccf-b672-46bf-81fb-34e420a93fe9",
+      "name": "Cliente temporal",
+      "phone": "3000000000",
+      "status": "nuevo",
+      "createdAt": "2026-12-14T16:19:21.019Z"
+    },
+    {
+      "id": "49d39f5c-95c5-4549-a621-69671fc13de9",
+      "name": "Brayan Bonilla",
+      "phone": "3008298317",
+      "email": "brayanbonillac18@gmail.com",
+      "message": "mazda 3",
+      "status": "nuevo",
+      "createdAt": "2026-12-14T16:16:55.022Z"
+    },
+    {
+      "id": "f44ddc09-7be6-4700-bdfc-e328d2d6602f",
+      "name": "Cliente temporal",
+      "phone": "3000000000",
+      "status": "nuevo",
+      "createdAt": "2026-12-14T16:16:05.292Z"
+    },
+    {
+      "id": "ed8f2981-4ccf-4f4d-94d5-345ac7fa932d",
+      "name": "Cliente temporal",
+      "phone": "3000000000",
+      "status": "nuevo",
+      "createdAt": "2026-12-14T16:06:11.636Z"
+    }
+  ],
+  "appointments": [],
+  "sales": [],
+  "users": [
+    {
+      "id": "admin",
+      "name": "Administrador",
+      "email": "admin@local.test",
+      "password": "cambiar123",
+      "role": "admin"
+    }
+  ],
+  "logs": [
+    {
+      "id": "287efc36-ed0d-40ee-946d-38504e00c616",
+      "user": "público",
+      "action": "nueva consulta",
+      "entity": "49d39f5c-95c5-4549-a621-69671fc13de9",
+      "at": "2026-12-14T16:16:55.024Z"
+    }
+  ]
+}
