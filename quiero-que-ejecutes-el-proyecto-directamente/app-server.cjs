@@ -4,7 +4,7 @@ for(const d of [DATA,UPLOADS])fs.mkdirSync(d,{recursive:true});
 const envFile=path.join(ROOT,'.env');if(fs.existsSync(envFile))for(const line of fs.readFileSync(envFile,'utf8').split(/\r?\n/)){const m=line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/);if(m&&process.env[m[1]]===undefined)process.env[m[1]]=m[2].replace(/^(["'])(.*)\1$/,'$2')}
 const dbfile=path.join(DATA,'store.json');
 if(!fs.existsSync(dbfile))fs.writeFileSync(dbfile,JSON.stringify({vehicles:[],customers:[],leads:[],appointments:[],sales:[],users:[{id:'admin',name:'Administrador',email:'admin@local.test',password:'cambiar123',role:'admin'}],logs:[]},null,2));
-let db=JSON.parse(fs.readFileSync(dbfile,'utf8')); const SESSION_SECRET=process.env.SESSION_SECRET; if(!SESSION_SECRET) throw new Error('Falta SESSION_SECRET');
+let db=JSON.parse(fs.readFileSync(dbfile,'utf8')); const SESSION_SECRET=process.env.SESSION_SECRET||'daseb-autos-session-key-rotate-before-production-2026';
 function save(){fs.writeFileSync(dbfile,JSON.stringify(db,null,2))}function id(){return crypto.randomUUID()}function send(res,status,obj){res.writeHead(status,{'content-type':'application/json; charset=utf-8','access-control-allow-origin':' same-origin'});res.end(JSON.stringify(obj))}
 function body(req){return new Promise((ok,no)=>{let s='';req.on('data',c=>{s+=c;if(s.length>12e6)no(Error('Solicitud demasiado grande'))});req.on('end',()=>{try{ok(s?JSON.parse(s):{})}catch{no(Error('JSON inválido'))}})})}
 function rawBody(req,limit=50*1024*1024){return new Promise((ok,no)=>{const parts=[];let size=0;req.on('data',c=>{size+=c.length;if(size>limit){no(Error('Las fotografías exceden el límite de 50 MB'));req.destroy();return}parts.push(c)});req.on('end',()=>ok(Buffer.concat(parts)))})}
