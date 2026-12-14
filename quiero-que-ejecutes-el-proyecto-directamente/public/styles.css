@@ -52,7 +52,7 @@ nav a:hover,nav .admin-link{color:#8db9ff}
 .hero-art{height:410px;border:1px solid #ffffff22!important;border-radius:8px;background:linear-gradient(145deg,#142a42,#0a1726)!important;box-shadow:0 28px 80px #0005;position:relative;overflow:hidden}
 .hero-art:before{display:block!important;content:"DASEB"!important;position:absolute;left:50%;top:37%;transform:translate(-50%,-50%);font:800 clamp(56px,8vw,100px)/1 Manrope,sans-serif;letter-spacing:.13em;color:#ffffff0d;white-space:nowrap}
 .hero-art:after{display:block!important;content:"AUTOS  ·  BOGOTÁ"!important;position:absolute;left:50%;top:57%;transform:translate(-50%,-50%);font:700 13px Manrope,sans-serif;letter-spacing:.34em;color:#a9c8ef;white-space:nowrap}
-.hero-art .hero-logo{display:none!important}
+.hero-art .hero-logo{display:block!important;visibility:visible!important;opacity:1!important}
 .inventory{max-width:1320px;padding:100px 5.5%}
 .section-head{margin-bottom:30px}
 .section-head h2{font:800 clamp(30px,4vw,43px) Manrope,sans-serif;letter-spacing:-.045em}
@@ -72,7 +72,7 @@ nav a:hover,nav .admin-link{color:#8db9ff}
 .trust{background:#f3f6fa;padding-top:75px;padding-bottom:75px;align-items:center}
 .trust h2{font:800 clamp(30px,4vw,44px)/1.13 Manrope,sans-serif;letter-spacing:-.045em;color:#14263b}
 .trust>p{font-size:15px;line-height:1.9;color:#647286}
-.trust .trust-logo{display:none!important}
+.trust .trust-logo{display:block!important;visibility:visible!important;opacity:1!important}
 .trust>div:first-child{flex:0 0 280px!important;min-width:280px!important;height:210px;background:linear-gradient(145deg,#0a1a2d,#17385f);border-radius:7px;position:relative;box-shadow:0 16px 35px #102b4c22}
 .trust>div:first-child:after{content:"DASEB AUTOS";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:800 21px Manrope,sans-serif;letter-spacing:.16em}
 .contact{max-width:1320px;padding-top:100px;padding-bottom:100px;gap:100px}
