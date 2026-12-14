@@ -120,3 +120,12 @@ footer span{color:#8293a8}
 .trust>div:first-child:after{display:none!important;content:none!important}
 .trust .trust-logo{display:block!important;visibility:visible!important;opacity:1!important;width:260px!important;max-width:100%!important;height:auto!important;max-height:280px!important;object-fit:contain!important}
 @media(max-width:760px){.nav .brand{width:145px}.nav .nav-brand-logo{max-height:58px}.hero-art .hero-logo{width:min(80%,300px)!important}.trust .trust-logo{width:190px!important}}
+
+
+/* Retirar por completo los emblemas gráficos de DASEB AUTOS */
+.nav-brand-logo,.hero-logo,.trust-logo{display:none!important;visibility:hidden!important;}
+.hero-art{display:none!important;}
+.trust{display:grid!important;grid-template-columns:1fr 1fr;}
+.trust>div:first-child{display:none!important;}
+.trust h2{max-width:100%;}
+@media(max-width:760px){.trust{grid-template-columns:1fr!important;}}
