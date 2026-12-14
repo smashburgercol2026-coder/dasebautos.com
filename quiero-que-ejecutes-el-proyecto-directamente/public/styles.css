@@ -21,3 +21,13 @@
 .trust>div:first-child{flex:0 0 280px!important;min-width:280px!important;display:flex!important;align-items:center!important;justify-content:center!important}
 .trust .trust-logo{position:relative!important;z-index:2!important;display:block!important;visibility:visible!important;opacity:1!important;width:260px!important;max-width:100%!important;height:auto!important;max-height:280px!important;object-fit:contain!important}
 @media(max-width:760px){.hero-art .hero-logo{width:min(80%,300px)!important}.trust>div:first-child{flex:0 0 auto!important;min-width:0!important;width:100%!important}.trust .trust-logo{width:190px!important}}
+
+/* Administración: miniaturas y acciones del inventario siempre visibles */
+.admin-vehicle-row{align-items:center;flex-wrap:wrap;gap:12px;padding:16px 0}
+.admin-vehicle-main{display:flex;align-items:center;gap:12px;min-width:220px;flex:1}
+.admin-vehicle-thumb{width:88px;height:64px;flex:0 0 88px;object-fit:cover;border-radius:4px;background:#e5e8eb;border:1px solid #d9dee3}
+.admin-vehicle-no-photo{display:grid;place-items:center;font-size:10px;color:#626b73}
+.row-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.row-actions button{font-size:12px!important;padding:8px 10px!important;border:1px solid #cbd2d9!important;border-radius:4px;background:#fff!important;color:#20262d!important;min-height:34px}
+.row-actions .delete-vehicle-button{background:#a51d2d!important;border-color:#a51d2d!important;color:#fff!important;font-weight:700}
+@media(max-width:760px){.admin-vehicle-main{min-width:100%}.row-actions{width:100%;gap:7px}.row-actions button{flex:1 1 auto}}
