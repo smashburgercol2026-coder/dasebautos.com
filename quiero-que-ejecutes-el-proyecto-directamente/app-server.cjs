@@ -1,5 +1,5 @@
 const http=require('node:http'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
-const ROOT=__dirname, DATA=path.join(ROOT,'data'), UPLOADS=path.join(ROOT,'uploads');
+const ROOT=__dirname, RUNTIME=process.env.VERCEL?'/tmp/daseb-autos':ROOT, DATA=path.join(RUNTIME,'data'), UPLOADS=path.join(RUNTIME,'uploads');
 for(const d of [DATA,UPLOADS])fs.mkdirSync(d,{recursive:true});
 const envFile=path.join(ROOT,'.env');if(fs.existsSync(envFile))for(const line of fs.readFileSync(envFile,'utf8').split(/\r?\n/)){const m=line.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*?)\s*$/);if(m&&process.env[m[1]]===undefined)process.env[m[1]]=m[2].replace(/^(["'])(.*)\1$/,'$2')}
 const dbfile=path.join(DATA,'store.json');
