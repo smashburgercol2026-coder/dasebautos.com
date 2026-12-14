@@ -3,5 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "description": "Plataforma de inventario automotriz con web pública y administración local",
-  "scripts": { "start": "node server.js", "test:smoke": "node scripts/smoke.js" }
+  "scripts": {
+    "start": "node app-server.cjs",
+    "test:smoke": "node scripts/smoke.js"
+  }
 }
