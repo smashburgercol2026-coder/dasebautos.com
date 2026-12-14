@@ -11,7 +11,7 @@ async function refresh(){
    </div>
    <div class="row-actions">
     <button type="button" onclick="editVehicle('${v.id}')">Editar</button>
-    <button type="button" onclick="setStatus('${v.id}','published')">${v.status}==='published'?'Publicado':'Volver a publicar'}</button>
+    <button type="button" onclick="setStatus('${v.id}','published')">${v.status==='published'?'Publicado':'Volver a publicar'}}</button>
     <button type="button" onclick="setStatus('${v.id}','reserved')">Reservar</button>
     <button type="button" onclick="setStatus('${v.id}','sold')">Vendido</button>
     <button type="button" class="delete-vehicle-button" onclick="removeVehicle('${v.id}')">Eliminar</button>
