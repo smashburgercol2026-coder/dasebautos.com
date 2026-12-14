@@ -12,3 +12,12 @@
 
 .trust-logo{display:block;width:min(260px,65vw);height:auto;max-height:260px;object-fit:contain;filter:drop-shadow(0 8px 20px #006dff35)}
 @media(max-width:760px){.trust-logo{width:190px;margin:0 auto 24px}.trust>div:first-child{text-align:center}}
+
+/* Logo oficial Daseb Autos: mostrarlo claramente en ambas ubicaciones */
+.hero-art{background:#05070b!important;display:flex!important;align-items:center!important;justify-content:center!important;isolation:isolate}
+.hero-art:before,.hero-art:after{display:none!important;content:none!important}
+.hero-art .hero-logo{position:relative!important;z-index:5!important;display:block!important;visibility:visible!important;opacity:1!important;width:min(92%,430px)!important;height:auto!important;max-height:94%!important;object-fit:contain!important}
+.trust{gap:42px}
+.trust>div:first-child{flex:0 0 280px!important;min-width:280px!important;display:flex!important;align-items:center!important;justify-content:center!important}
+.trust .trust-logo{position:relative!important;z-index:2!important;display:block!important;visibility:visible!important;opacity:1!important;width:260px!important;max-width:100%!important;height:auto!important;max-height:280px!important;object-fit:contain!important}
+@media(max-width:760px){.hero-art .hero-logo{width:min(80%,300px)!important}.trust>div:first-child{flex:0 0 auto!important;min-width:0!important;width:100%!important}.trust .trust-logo{width:190px!important}}
