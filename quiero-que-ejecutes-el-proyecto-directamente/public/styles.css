@@ -110,3 +110,13 @@ footer span{color:#8293a8}
  footer{padding:26px 5%}
 }
 @media(max-width:440px){.hero h1{font-size:39px}.grid{grid-template-columns:1fr}}
+
+
+/* Logo oficial en el encabezado, hero y sección de confianza */
+.nav .brand{display:flex;align-items:center;height:100%;width:190px;letter-spacing:0}
+.nav .nav-brand-logo{display:block;width:100%;max-height:68px;height:auto;object-fit:contain}
+.hero-art:before,.hero-art:after{display:none!important;content:none!important}
+.hero-art .hero-logo{display:block!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:5!important;width:min(92%,430px)!important;height:auto!important;max-height:94%!important;object-fit:contain!important}
+.trust>div:first-child:after{display:none!important;content:none!important}
+.trust .trust-logo{display:block!important;visibility:visible!important;opacity:1!important;width:260px!important;max-width:100%!important;height:auto!important;max-height:280px!important;object-fit:contain!important}
+@media(max-width:760px){.nav .brand{width:145px}.nav .nav-brand-logo{max-height:58px}.hero-art .hero-logo{width:min(80%,300px)!important}.trust .trust-logo{width:190px!important}}
