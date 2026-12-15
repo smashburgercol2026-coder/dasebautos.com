@@ -129,3 +129,24 @@ footer span{color:#8293a8}
 .trust>div:first-child{display:none!important;}
 .trust h2{max-width:100%;}
 @media(max-width:760px){.trust{grid-template-columns:1fr!important;}}
+
+
+/* Mejoras de carga de vehículos desde móviles */
+.upload-label input[type=file]{display:block;width:100%;max-width:100%;min-height:52px;margin-top:10px;padding:12px;border:1px dashed #9aa9bc;border-radius:10px;background:#f7f9fc;color:#14263b;font-size:14px}
+.upload-label small{display:block;line-height:1.55;margin-top:8px}
+.photo-preview{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
+.photo-thumb{min-width:0;position:relative}
+.photo-thumb img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
+@media(max-width:760px){
+ .admin-wrap{padding:22px 14px}
+ .admin-grid{grid-template-columns:minmax(0,1fr)!important;gap:16px}
+ .vehicle-form{grid-template-columns:minmax(0,1fr)!important}
+ .vehicle-form>label,.vehicle-form>.wide{grid-column:1/-1!important}
+ .upload-label input[type=file]{font-size:13px;min-height:58px}
+ .photo-preview{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .admin-vehicle-row{align-items:flex-start;flex-direction:column;gap:10px}
+ .admin-vehicle-main{width:100%;min-width:0}
+ .row-actions{display:flex;flex-wrap:wrap;gap:8px}
+ .row-actions button{min-height:42px;padding:9px 12px}
+ .admin-body .card{padding:17px}
+}
