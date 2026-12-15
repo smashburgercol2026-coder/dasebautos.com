@@ -49,9 +49,10 @@ async function prepareVehiclePhoto(file){
  let width=bitmap.width,height=bitmap.height,maxSide=1600;
  if(Math.max(width,height)>maxSide){const scale=maxSide/Math.max(width,height);width=Math.round(width*scale);height=Math.round(height*scale)}
  const canvas=document.createElement('canvas');canvas.width=width;canvas.height=height;
- const ctx=canvas.getContext('2d',{alpha:false});ctx.fillStyle='#fff';ctx.fillRect(0,0,width,height);ctx.drawImage(bitmap,0,0,width,height);bitmap.close?.();
+ let ctx=canvas.getContext('2d',{alpha:false});ctx.fillStyle='#fff';ctx.fillRect(0,0,width,height);ctx.drawImage(bitmap,0,0,width,height);
  let quality=.8,blob=null;
- for(let attempt=0;attempt<5;attempt++){blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',quality));if(blob&&blob.size<=1200*1024)break;quality-=.08;if(quality<.48){canvas.width=Math.round(canvas.width*.82);canvas.height=Math.round(canvas.height*.82);quality=.68}}
+ for(let attempt=0;attempt<7;attempt++){blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',quality));if(blob&&blob.size<=1200*1024)break;quality-=.1;if(quality<.5){width=Math.round(width*.82);height=Math.round(height*.82);canvas.width=width;canvas.height=height;ctx=canvas.getContext('2d',{alpha:false});ctx.fillStyle='#fff';ctx.fillRect(0,0,width,height);ctx.drawImage(bitmap,0,0,width,height);quality=.7}}
+ bitmap.close?.();
  if(!blob||blob.size>1400*1024)throw Error(file.name+': no se pudo reducir lo suficiente. Elige otra foto.');
  const base=file.name.replace(/\.[^.]+$/,'').replace(/[^a-z0-9_-]/gi,'_');
  return new File([blob],(base||'vehiculo')+'.jpg',{type:'image/jpeg',lastModified:Date.now()});
